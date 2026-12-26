@@ -298,7 +298,7 @@ input,textarea{outline:none;font-family:inherit}
     <button onclick="openMedia()" id="btnMedia" style="background:none;color:var(--accent-gold);font-size:22px">📎</button>
     <button onclick="recordVoice()" id="btnVoice" style="background:none;color:var(--accent-gold);font-size:22px">🎤</button>
     <input id="inputPesan" placeholder="Ketik pesan..." maxlength="1000" onkeydown="if(event.key==='Enter')kirimPesan()" oninput="typingIndicator()">
-    <button class="sendBtn" onclick="kirimPesan()">➤</button>
+    <button class="sendBtn" onclick="kirimPesan()" style="order:-1">➤</button>
   </div>
 </div>
 
