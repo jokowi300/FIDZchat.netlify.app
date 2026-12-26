@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-appcheck-compat.js"></script>
 <title>FIDZ CHAT PRO - WHATSAPP STYLE</title>
 <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
@@ -484,8 +483,7 @@ function hookPresenceLifecycle(){if(!pakaiFirebase)return;window.addEventListene
 
 // ===== FIREBASE INIT =====
 try{
-  firebase.initializeApp(FIREBASE_CONFIG);firebase.appCheck().activate('6LfOB1EuAAAAALkrD_tVI9R6th2fZ_FSacGiKCWn', true);db=firebase.database();pakaiFirebase=true;
-  myPresenceRef=db.ref('presence/'+(saya?saya.toLowerCase():'_'));
+  firebase.initializeApp(FIREBASE_CONFIG); myPresenceRef=db.ref('presence/'+(saya?saya.toLowerCase():'_'));
   
   db.ref('users').on('value',function(snap){
     var data=snap.val()||{};
