@@ -483,7 +483,8 @@ function hookPresenceLifecycle(){if(!pakaiFirebase)return;window.addEventListene
 
 // ===== FIREBASE INIT =====
 try{
-  firebase.initializeApp(FIREBASE_CONFIG); myPresenceRef=db.ref('presence/'+(saya?saya.toLowerCase():'_'));
+  firebase.initializeApp(FIREBASE_CONFIG);db=firebase.database();pakaiFirebase=true;
+  myPresenceRef=db.ref('presence/'+(saya?saya.toLowerCase():'_'));
   
   db.ref('users').on('value',function(snap){
     var data=snap.val()||{};
